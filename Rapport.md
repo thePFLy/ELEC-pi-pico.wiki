@@ -21,7 +21,7 @@ Notre groupe s'est réparti les tâches de façon à ce que tout le monde travai
 Les plans .sch et .brd sont terminés et potentiellement correctes. Lors des cours pratique au laboratoire, nous avons eu la chance de tester les connexions et le code. Malheureusement, nous n'avons toujours pas réussi à faire fonctionner le code correctement. En ce qui concerne le dysfonctionnement du projet, nous avons dès a présent une piste que nous allons étudiée (ça serait au niveau de l'afficheur 7 segments - anode/cathode commune). 
 Globalement, il nous reste à régler ce léger problème et affiner le code afin de clôturer le projet.
 
-# Fonctionnement électronique
+## Fonctionnement électronique
 
 ## État d'avancement de la programmation
 Comme expliqué, le code n'est toujours pas fonctionnel. La structure du code est correcte mais le problème est encore à définir même si nous pensons qu'il s'agit d'un problème de la gestion des thread pas encore fonctionnelle.
