@@ -39,3 +39,10 @@ Comme expliqué, le code n'est toujours pas fonctionnel. La structure du code es
 
 ## Pistes envisagées
 Notre attention va se porter tout d'abord sur le bon fonctionnement du code et la modification de l'afficheur 7 segments.
+
+Groupe 7:
+MOERS Simon
+DOUROV Maxime
+HOORENS Julien
+CRUQUENAIRE Achille
+GENDEBIEN Jonas
