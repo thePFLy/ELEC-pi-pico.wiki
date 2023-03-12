@@ -11,8 +11,9 @@ sorties digitales dont l’affichage de l’information d’alarme.
 ## composants
 * μC: il s’agit donc du Raspberry Pi PICO. Sa programmation et l’échange de données avec l’application Python peut se faire via l’interface USB
 * Sonde à ultrasons: il s’agit d’un HC-SR04.
-* 
-
+* Affichage de la distance sur deux afficheurs 7-segments à cathodes communes ou à anodes communes
+* Alerte: elle est signalée par une LED rouge qui clignote. Lorsqu’aucune alerte n’est en cours, une LED verte doit rester en permanence allumée
+* Interface Python sur PC: elle doit afficher si une alerte est en cours ou pas. De plus, elle doit permettre d’envoyer au PICO la valeur de la distance au-delà (ou en dessous) de laquelle l’alerte est déclenchée. Elle communique avec le port USB du PICO
 
 # Répartition du travail au sein du groupe
 
