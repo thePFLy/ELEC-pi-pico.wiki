@@ -21,7 +21,9 @@ En ce qui concerne notre raisonnement électronique, nous avons donc une led ver
 branchés: 
 * soit directement au raspberry pi PICO, ce qui revenait a utiliser 14 pins + GND + le pin pour le cas d'une grandeur mesurée en mètre.
 * soit utiliser des décodeurs 7 segments.
+
 Nous avions donc opté pour la technique la plus logique pour nous étant d'utiliser des décodeurs 7 segments. Une autre réflexion arrive alors, nous devions faire le choix entre l'utilisation de:
+
 * soit un afficheur par 7 segments
 * soit un afficheur pour les deux 7 segments
 Notre décision a été l'utilsation de un seul afficheur 7 segments afin d'utiliser le moins de ressources possibles. Pour cela, nous avons dû différencier les deux afficheurs, c'est pourquoi nous avons utiliser deux transistors qui vont bloquer l'accès au GND des afficheurs 7 segments de manière à sélectionner le bon afficheur.
