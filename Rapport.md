@@ -17,13 +17,14 @@ sorties digitales dont l’affichage de l’information d’alarme.
 ## Répartition du travail au sein du groupe
 Notre groupe s'est réparti les tâches de façon à ce que tout le monde travaille ou participe un minimum au projet. Nous avons d'abord réfléchi tous ensemble au fonctionnement de celui-ci et ensuite avons développé notre idée lors des cours pratique au laboratoire en comprenant dans un premier temps le fonctionnement du Raspberry pi PICO et de sa connexion avec un IDE. Les plans sur Eagle ont ensuite été implémenté en appel sur plusieurs semaines. Le code (main et interface graphique) quant à lui a été mis en place indépendamment par certains membre du groupe tout en s'assurant que celui-ci ait été compris par tout les membres du groupe.
 
+## Fonctionnement électronique
+
 ## État d'avancement général
 Les plans .sch et .brd sont terminés et potentiellement correctes. Lors des cours pratique au laboratoire, nous avons eu la chance de tester les connexions et le code. Malheureusement, nous n'avons toujours pas réussi à faire fonctionner le code correctement. En ce qui concerne le dysfonctionnement du projet, nous avons dès a présent une piste que nous allons étudiée (ça serait au niveau de l'afficheur 7 segments - anode/cathode commune). 
 Globalement, il nous reste à régler ce léger problème et affiner le code afin de clôturer le projet.
-
-## Fonctionnement électronique
 
 ## État d'avancement de la programmation
 Comme expliqué, le code n'est toujours pas fonctionnel. La structure du code est correcte mais le problème est encore à définir même si nous pensons qu'il s'agit d'un problème de la gestion des thread pas encore fonctionnelle.
 
 ## Pistes envisagées
+Notre attention va se porter tout d'abord sur le bon fonctionnement du code et la modification de l'afficheur 7 segments.
