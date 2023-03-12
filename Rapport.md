@@ -24,4 +24,3 @@ sorties digitales dont l’affichage de l’information d’alarme.
 # État d'avancement de la programmation
 
 # Pistes envisagées
-
