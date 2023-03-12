@@ -16,7 +16,7 @@ sorties digitales dont l’affichage de l’information d’alarme.
 ## Répartition du travail au sein du groupe
 Notre groupe s'est réparti les tâches de façon à ce que tout le monde travaille ou participe un minimum au projet. Nous avons d'abord réfléchi tous ensemble au fonctionnement de celui-ci et ensuite avons développé notre idée lors des cours pratique au laboratoire en comprenant dans un premier temps le fonctionnement du Raspberry pi PICO et de sa connexion avec un IDE. Les plans sur Eagle ont ensuite été implémenté en distanciel sur plusieurs semaines. Le code (main et interface graphique) quant à lui a été mis en place indépendamment par certains membre du groupe, en utilisant les autres membres du groupe comme peer review.
 
-## Fonctionnement électronique
+## Raisonnement
 En ce qui concerne notre raisonnement électronique, nous avons donc une led verte et une led rouges et donc une résistance par led avec un GND commun lié sur le raspberry pi PICO. Pour le sonomètre, le principe est similaire et les connexions sont dictées par sa datasheet. C'est pourquoi il n'y avait pas beaucoup de réflexion à faire pour celui-ci si ce n'est que nous avons besoin de deux pins pour le VCC et GND et deux pins de communication. Des complications sont ensuite arrivées quant à la réflexion par rapport aux afficheurs 7 segments. Il y avait plusieurs façons de les 
 branchés: 
 * soit directement au raspberry pi PICO, ce qui revenait a utiliser 14 pins + GND + le pin pour le cas d'une grandeur mesurée en mètre.
