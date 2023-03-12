@@ -14,7 +14,7 @@ sorties digitales dont l’affichage de l’information d’alarme.
 * Affichage de la distance sur deux afficheurs 7-segments à cathodes communes ou à anodes communes
 * Alerte: elle est signalée par une LED rouge qui clignote. Lorsqu’aucune alerte n’est en cours, une LED verte doit rester en permanence allumée
 * Interface Python sur PC: elle doit afficher si une alerte est en cours ou pas. De plus, elle doit permettre d’envoyer au PICO la valeur de la distance au-delà (ou en dessous) de laquelle l’alerte est déclenchée. Elle communique avec le port USB du PICO
-# Répartition du travail au sein du groupe
+## Répartition du travail au sein du groupe
 Notre groupe s'est réparti les tâches de façon à ce que tout le monde travaille ou participe un minimum au projet. Nous avons d'abord réfléchi tous ensemble au fonctionnement de celui-ci et ensuite avons développé notre idée lors des cours pratique au laboratoire en comprenant dans un premier temps le fonctionnement du Raspberry pi PICO et de sa connexion avec un IDE. Les plans sur Eagle
 
 ## État d'avancement général
