@@ -15,12 +15,13 @@ sorties digitales dont l’affichage de l’information d’alarme.
 * Alerte: elle est signalée par une LED rouge qui clignote. Lorsqu’aucune alerte n’est en cours, une LED verte doit rester en permanence allumée
 * Interface Python sur PC: elle doit afficher si une alerte est en cours ou pas. De plus, elle doit permettre d’envoyer au PICO la valeur de la distance au-delà (ou en dessous) de laquelle l’alerte est déclenchée. Elle communique avec le port USB du PICO
 ## Répartition du travail au sein du groupe
-Notre groupe s'est réparti les tâches de façon à ce que tout le monde travaille ou participe un minimum au projet. Nous avons d'abord réfléchi tous ensemble au fonctionnement de celui-ci et ensuite avons développé notre idée lors des cours pratique au laboratoire en comprenant dans un premier temps le fonctionnement du Raspberry pi PICO et de sa connexion avec un IDE. Les plans sur Eagle ont ensuite été implémenté en appel sur plusieurs semaines. Le code quant à lui a été mis en place indépendamment par certains membre du groupe tout en s'assurant que celui-ci ait été compris par tout les membres du groupe.
+Notre groupe s'est réparti les tâches de façon à ce que tout le monde travaille ou participe un minimum au projet. Nous avons d'abord réfléchi tous ensemble au fonctionnement de celui-ci et ensuite avons développé notre idée lors des cours pratique au laboratoire en comprenant dans un premier temps le fonctionnement du Raspberry pi PICO et de sa connexion avec un IDE. Les plans sur Eagle ont ensuite été implémenté en appel sur plusieurs semaines. Le code (main et interface graphique) quant à lui a été mis en place indépendamment par certains membre du groupe tout en s'assurant que celui-ci ait été compris par tout les membres du groupe.
 
 ## État d'avancement général
-
-## État d'avancement de la simulation
+Les plans .sch et .brd sont terminés et potentiellement correctes. Lors des cours pratique au laboratoire, nous avons eu la chance de tester les connexions et le code. Malheureusement, nous n'avons toujours pas réussi à faire fonctionner le code correctement. En ce qui concerne le dysfonctionnement du projet, nous avons dès a présent une piste que nous allons étudiée (ça serait au niveau de l'afficheur 7 segments - anode/cathode commune). 
+Globalement, il nous reste à régler ce léger problème et affiner le code afin de clôturer le projet.
 
 ## État d'avancement de la programmation
+
 
 ## Pistes envisagées
