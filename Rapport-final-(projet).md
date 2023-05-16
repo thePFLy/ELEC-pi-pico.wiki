@@ -90,6 +90,11 @@ calculer la distance lors d'un tir avec une gachette
 ### Conclusion
 
 ### Conclusions personnelles
+* MOERS Simon: 
+* DOUROV Maxime:
+* HOORENS Julien:
+* CRUQUENAIRE Achille:
+* GENDEBIEN Jonas:
 
 ### Bibliographie
 
