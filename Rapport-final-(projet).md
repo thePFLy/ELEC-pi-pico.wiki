@@ -1,8 +1,8 @@
 ## Planning du projet
 ### Étapes principales et sous-étapes
 1. **Comprendre la problématique**
-* _Raisonnement_: Après avoir déterminé le but de ce projet, la première étape a été de penser à la façon d'atteindre la travail demandé et la logique à mettre en place pour l'atteindre
-* _fonctionnement_: Comment les connexions entre les différents appareil (pico, pcb, ...) vont être mis en place.
+* _Raisonnement_: Après avoir déterminé l'objectif de ce projet, notre première étape a été de réfléchir à la meilleure approche pour atteindre le travail demandé et à la logique à mettre en place pour y parvenir. Nous avons pris le temps d'analyser les exigences du projet et de concevoir une stratégie claire pour y répondre.
+* _fonctionnement_: La façon dont les connexions entre les différents appareil vont être mis en place (pico, pcb, ...).
 **Ressources**: 
 * matériel: notes et schémas
 * personnes: l'entièreté du groupe
@@ -93,10 +93,8 @@ Une application plus avancée de ce projet serait le calcul de la distance lors 
 
 
 ### Conclusion
-fun elec
-comm seriale > en artduino
-temps mal gerer par rapport aux autres projets
-
+En conclusion, nous avons trouvé l'ensemble de ce projet très amusant. Cependant, nous reconnaissons que notre gestion du temps n'a pas été optimale par rapport à d'autres projets auxquels nous avons dû avancer simultanément. Nous avons également rencontré des difficultés avec MicroPython et estimons que la communication série serait plus efficace avec Arduino.
+Nous sommes conscients des améliorations possibles mais n'avons pas eu l'occasion de le mettre en place du à notre gestion de temps.
 
 ### Conclusions personnelles
 * MOERS Simon: 
