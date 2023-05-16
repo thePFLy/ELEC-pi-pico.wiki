@@ -8,7 +8,9 @@
 * personnes: l'entièreté du groupe
 * temps: 2h
 
-2. Établir un plan de travail ----> Agenda
+2. **Établir un plan de travail**
+Afin d'assurer que le projet soit fini à temps, il était important pour nous de définir les étapes ainsi que un planning pour tout le projet.
+
 3. Mise en place du schéma logique (Eagle) ----> Logiciel Eagle 
 4. Création du PCB ----> Eagle + entreprise
 5. Connexion avec le Pico
