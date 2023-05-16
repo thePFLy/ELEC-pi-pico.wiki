@@ -2,8 +2,8 @@
 ### Étapes principales et sous-étapes
 1. **Comprendre la problématique**
 * _Raisonnement_: Après avoir déterminé le but de ce projet, la première étape a été de penser à la façon d'atteindre la travail demandé et la logique à mettre en place pour l'atteindre
-* _fonctionnement_: 
-* _idées_:
+* _fonctionnement_: Comment les connexions entre les différents appareil (pico, pcb, ...) vont être mis en place.
+
 2. Établir un plan de travail ----> Agenda
 3. Mise en place du schéma logique (Eagle) ----> Logiciel Eagle 
 4. Création du PCB ----> Eagle + entreprise
