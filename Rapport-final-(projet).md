@@ -106,9 +106,9 @@ En conclusion, nous avons trouvé l'ensemble de ce projet très amusant. Cependa
 Nous sommes conscients des améliorations possibles mais n'avons pas eu l'occasion de le mettre en place du à notre gestion de temps.
 
 ### Conclusions personnelles
-* MOERS Simon: 
+* MOERS Simon: Malgré les difficultées rencontrées, le projet m'a permis d'en apprendre sur les micro-controlleurs et la manière de les connecter avec différents composants. 
 * DOUROV Maxime:
-* HOORENS Julien:
+* HOORENS Julien: J'aurais préféré utiliser autre chose que du micropython comme par ex de l'arduino mais le projet reste intéréssant dans son ensemble.
 * CRUQUENAIRE Achille:
 * GENDEBIEN Jonas:
 
