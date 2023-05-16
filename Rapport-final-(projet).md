@@ -1,5 +1,11 @@
 ## Planning du projet
 ### Étapes principales et sous-étapes
+1.
+2.
+3.
+4.
+5.
+6.
 
 décomposant le projet en étapes principales,
 et s'il y a lieu en sous-étapes, avec pour chacune d'elles une
@@ -18,3 +24,11 @@ Notre groupe s'est réparti les tâches de façon à ce que tout le monde travai
 ## Conclusions personnelles
 
 ## Bibliographie
+
+## Groupe 7
+
+    *MOERS Simon
+    *DOUROV Maxime
+    *HOORENS Julien
+    *CRUQUENAIRE Achille
+    *GENDEBIEN Jonas
