@@ -301,8 +301,26 @@ if __name__ == "__main__":
 
 ## Caractéristiques techniques
 * Raspberry Pi PICO
-* Sonde à ultrasons HC-SR04.
-* Décodeur 7 segments à cathode communes 4511
-* Résistances
-* Transistors 2N2222
-* Afficheur 7 segment à cathode commune
+* **Sonde à ultrasons HC-SR04**:  
+Tension d'alimentation de 5V DC.  
+Ondes ultrasonores à une fréquence de 40 kHz.  
+Capable de mesurer des distances allant de 2 cm à environ 400 cm.  
+Angle de détection d'environ 15 degrés.  
+Fonctionne dans une plage de température allant de -10°C à 70°C.  
+
+* **Décodeur 7 segments à cathode communes 4511**  
+Décodeur BCD vers 7 segments à cathodes communes.  
+Accepte des entrées en code binaire décimal (BCD) de 4 bits (D0, D1, D2, D3).  
+Fonctionne avec une tension d'alimentation typique de 5V DC.  
+Les broches d'entrée (D0, D1, D2, D3) sont normalement actives à un niveau logique bas (0) pour représenter les chiffres en BCD.  
+
+* **Résistances**:  
+100, 200, 470,  
+* Transistors 2N2222:  
+Type NPN
+Le courant de collecteur maximum (Ic) du 2N2222 est d'environ 800 mA (milliampères). La tension de collecteur maximum (Vc) est d'environ 30 V (volts).  
+La fréquence de transition du 2N2222 est d'environ 300 MHz  
+
+* Afficheur 7 segment:  
+cathode commune
+
