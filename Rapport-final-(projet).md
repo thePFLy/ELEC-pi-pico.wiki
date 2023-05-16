@@ -88,6 +88,9 @@ thread pour élégance
 calculer la distance lors d'un tir avec une gachette
 
 ### Conclusion
+fun elec
+comm seriale > en artduino
+temps mal gerer par rapport aux autres projets
 
 ### Conclusions personnelles
 * MOERS Simon: 
