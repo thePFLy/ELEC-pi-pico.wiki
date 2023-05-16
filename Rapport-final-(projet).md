@@ -34,8 +34,8 @@ Après avoir correctement mis en place le schéma logique, nous avons utilisé E
 * _Initialisation du code et réflexion_: Nous avons consacré du temps à réfléchir sur le code pour résoudre plusieurs problématiques et avons commencé à en implémenter les premières parties.
 **Ressources**: 
 * matériel: Eagle, impression
-* personnes: Achille et Maxime pour l'implémentation du code
-* temps: 3 jours `Semaine du 02/03/2023 au 12/03/2023`
+* personnes: Achille et Maxime pour l'implémentation du début du code
+* temps: 1 jours `Semaine du 02/03/2023 au 12/03/2023`
 
 6. mi-rpojet
 Rendu du rapport mi-projet et fichier Eagle .brd  
