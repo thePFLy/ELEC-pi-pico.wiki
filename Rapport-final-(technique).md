@@ -1,20 +1,20 @@
 ## Déscriptif de la carte
-La carte comporte tout d'abord un micro-contolleur Raspberry Pi Pico qui gère l'ensemble des composants présents sur le PCB. Un capteur ultrason qui nous permet de mesurer la distance entre lui et un objet. 
-Deux afficheurs 7 segments sont aussi présents afin d'afficher la valeur mesurée par le capteur. Ceux-ci sont protégé par des résistances et leur affichage est géré par le décodeur 7 segments.
-Nous avons implémenté des transistors qui permet de switcher de afficheur 7 segments   
+### Déscription
+La carte comprend tout d'abord un microcontrôleur Raspberry Pi Pico qui gère l'ensemble des composants présents sur le PCB. Nous avons intégré un capteur ultrason qui nous permet de mesurer la distance entre l'objet et lui-même. Ce capteur est équipé d'un pont diviseur pour protéger le microcontrôleur.
 
-Un micro controlleur pi pico qui gère le tt
-Capteur ultra-son mesurer distance
-deux afficheurs 7 segments
-decodeur cathode commune
-deux tansistors 
-deux leds
-des resistances pour protéger les diff composants
+Deux afficheurs 7 segments sont également présents pour afficher la valeur mesurée par le capteur. Ils sont protégés par des résistances et leur affichage est géré par un décodeur 7 segments.
 
-Brancher le pico sur un ordinateur
-et demarrer l'application avec la gui
-définir la distance limite
-la distance se mesure en face du capteur 
+Nous avons mis en place des transistors pour commuter entre les deux afficheurs 7 segments, afin de n'avoir besoin que d'un seul décodeur.
+
+De plus, deux LED sont présentes pour indiquer à l'utilisateur si la valeur mesurée dépasse la limite établie par celui-ci.
+
+### Mode d'emploi
+1. Connecter le Raspberry Pi Pico à un ordinateur à l'aide d'un câble USB approprié.
+2. Allumez le Raspberry Pi Pico en le branchant sur une source d'alimentation.
+3. Sur ordinateur, démarrez l'application qui comprend l'interface graphique (GUI).
+4. Une fois l'application lancée, recherchez l'option permettant de définir la distance limite.
+5. Entrez la distance limite souhaitée dans l'interface de l'application. Assurez-vous de comprendre que la distance est mesurée en face du capteur.
+6. Une fois que la distance limite est définié, l'application utilisera cette valeur pour effectuer des mesures et fournir des résultats en fonction de la distance réelle mesurée par le capteur ultrason du Raspberry Pi Pico.
 
 
 ## Schémas
