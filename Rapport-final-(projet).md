@@ -3,13 +3,17 @@
 1. **Comprendre la problématique**
 * _Raisonnement_: Après avoir déterminé le but de ce projet, la première étape a été de penser à la façon d'atteindre la travail demandé et la logique à mettre en place pour l'atteindre
 * _fonctionnement_: Comment les connexions entre les différents appareil (pico, pcb, ...) vont être mis en place.
-> Ressources: 
+**Ressources**: 
 * matériel: notes et schémas
 * personnes: l'entièreté du groupe
 * temps: 2h
 
 2. **Établir un plan de travail**
 Afin d'assurer que le projet soit fini à temps, il était important pour nous de définir les étapes ainsi que un planning pour tout le projet.
+**Ressources**: 
+* matériel: Agenda
+* personnes: l'entièreté du groupe
+* temps: 1h
 
 3. Mise en place du schéma logique (Eagle) ----> Logiciel Eagle 
 4. Création du PCB ----> Eagle + entreprise
