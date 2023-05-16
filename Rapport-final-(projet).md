@@ -4,6 +4,9 @@
 * _Raisonnement_: Après avoir déterminé le but de ce projet, la première étape a été de penser à la façon d'atteindre la travail demandé et la logique à mettre en place pour l'atteindre
 * _fonctionnement_: Comment les connexions entre les différents appareil (pico, pcb, ...) vont être mis en place.
 > Ressources: 
+* matériel: 
+* personnes: l'entièreté du groupe
+* temps: 2h
 
 2. Établir un plan de travail ----> Agenda
 3. Mise en place du schéma logique (Eagle) ----> Logiciel Eagle 
