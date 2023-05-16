@@ -8,31 +8,30 @@
 * personnes: l'entièreté du groupe
 * temps: 2h `13/02/2023`
 
-2. **Établir un plan de travail**
-Afin d'assurer que le projet soit fini à temps, il était important pour nous de définir les étapes ainsi que un planning pour tout le projet.  
+2. **Établir un plan de travail**  
+Afin d'assurer que le projet soit fini à temps, il était important pour nous de définir les étapes ainsi que un planning pour le projet.  
 **Ressources**: 
 * matériel: Agenda
 * personnes: l'entièreté du groupe
 * temps: 1h `15/02/2023`
 
 3. Mise en place du schéma logique
-Cette étapes consiste à mettre en place le schéma logique correctement pensé du projet. Nous avons utilisé Eagle pour cette étape, ce qui nous permettra d'ensuite créer le PCB à partir de ce schéma.  
+Cette étape consiste à mettre en place le schéma logique préalablement conçu pour le projet. Pour réaliser cette tâche, nous avons utilisé le logiciel Eagle, qui nous a permis de créer un schéma détaillé. Ce schéma servira de base pour la création ultérieure du PCB, en veillant à ce que toutes les connexions et les composants nécessaires soient correctement représentés.
 **Ressources**: 
 * matériel: Eagle
 * personnes: Julien, Maxime, Simon
 * temps: 2 jours `fin février début mars`
 
 4. Création du PCB
-Lorsque le schéma logique a été "correctement" implémenté, nous avons dans Eagle implémenté le PCB qui sera ensuite imprimé.
-Cette étape a demandé beaucoup de changements notamment sur l'étape du schéma logique de Eagle qui n'était pas totalement optimal.  
+Après avoir correctement mis en place le schéma logique, nous avons utilisé Eagle pour concevoir le PCB qui sera ensuite imprimé. Cependant, cette étape a nécessité plusieurs modifications en raison d'optimisations nécessaires dans le schéma logique initial. Nous avons veillé à prendre en compte les dimensions, les contraintes d'espacement et les règles de routage spécifiques au projet pour assurer une disposition optimale des composants et une interconnexion fiable.
 **Ressources**: 
 * matériel: Eagle, impression
 * personnes: Julien, Simon
 * temps: 3 jours `début mars`
 
 5. Connexion avec le Pico
-* _Installation des requirements_: Lors d'un labo, nous avons eu la possibilité d'utiliser le Raspberry Pi pico et en avons donc profité pour installer les outils nécessaire au projet tel que micro-python, Thonny...
-* _Initialisation du code et réflexion_: Réflexion pour le code de plusieurs problématiques et début d'implémentation ce celui-ci  
+* _Installation des requirements_: Lors d'un laboratoire, nous avons saisi l'opportunité d'utiliser le Raspberry Pi Pico et avons procédé à l'installation des outils nécessaires à notre projet, tels que MicroPython et Thonny.
+* _Initialisation du code et réflexion_: Nous avons consacré du temps à réfléchir sur le code pour résoudre plusieurs problématiques et avons commencé à en implémenter les premières parties.
 **Ressources**: 
 * matériel: Eagle, impression
 * personnes: Achille et Maxime pour l'implémentation du code
@@ -46,7 +45,7 @@ Rendu du rapport mi-projet et fichier Eagle .brd
 * temps: 1 jour `14/03/2023` et `15/03/2023`
 
 7. Reçu du PCB
-* _soudures _: Le reçu du PCB et le labo nous ont permis la soudure des différents composants avec le PCB.
+* _soudures _: Grâce à la réception du PCB et au laboratoire, nous avons pu procéder à la soudure des différents composants sur le PCB.
 * _test de connexion_: connexion réussie
 * _test du code_: Code mis en place non-fonctionnel   
 **Ressources**: 
@@ -73,17 +72,26 @@ Rendu du rapport mi-projet et fichier Eagle .brd
 * temps: 1 jour `16/05/2023`
 
 ### Répartition des tâches
-Notre groupe s'est réparti les tâches de façon à ce que tout le monde travaille ou participe un minimum au projet. Nous avons d'abord réfléchi tous ensemble au fonctionnement de celui-ci et ensuite avons développé notre idée lors des cours pratique au laboratoire en comprenant dans un premier temps le fonctionnement du Raspberry pi PICO et de sa connexion avec un IDE. Les plans sur Eagle ont ensuite été implémenté en distanciel sur plusieurs semaines. Le code (main et interface graphique) quant à lui a été mis en place indépendamment par certains membre du groupe, en utilisant les autres membres du groupe comme peer review.
+Notre groupe s'est organisé de manière à ce que tous les membres participent au projet, bien que certains aient contribué plus activement que d'autres. Nous avons réparti les tâches de manière équilibrée, en tenant compte des compétences et des disponibilités de chacun.
+
+Nous avons entamé une réflexion collective sur le fonctionnement du projet, puis nous avons développé nos idées lors des séances pratiques en laboratoire, en nous familiarisant avec le Raspberry Pi Pico et son intégration avec un IDE.
+
+Par la suite, nous avons travaillé à distance sur plusieurs semaines pour réaliser les plans sur Eagle. Chaque membre a été encouragé à apporter sa contribution en ajoutant des composants et en optimisant les connexions, dans la mesure de ses compétences et de ses capacités, afin d'assurer la qualité globale du schéma.
+
+En ce qui concerne le code, certains membres du groupe ont pris en charge le développement du code principal et de l'interface graphique de manière indépendante. Nous avons mis en place un processus de revue par les pairs, où chaque membre a pu apporter son expertise et ses suggestions pour améliorer la qualité du code.
+
+Bien que la participation ait pu varier entre les membres, nous avons valorisé les contributions de chacun et tiré parti de leurs compétences individuelles dans la mesure du possible. Notre collaboration active et notre organisation efficace nous ont permis de progresser dans le projet et de réaliser des avancées significatives.
 
 ### Problèmes rencontrés, solutions apportées
 
-Le permier problème a été l'oubli du pont diviseur de tension pour la data venant du capteur ultra-son. Nous avions du donc retravailler le pcb sur Eagle afin de le renvoyer pour l'impression du pcb.
-Un certain nombre de soucis avec les composants ont été découvert par la suite, nous avons du changer le capteur ultra-son et le décodeur 7 segment car ceux-ci étaient déffectueux.
+Le premier problème rencontré a été l'oubli du pont diviseur de tension pour la data provenant du capteur ultrasonique. Nous avons dû revoir le schéma sur Eagle afin de corriger cette omission avant de renvoyer le PCB pour l'impression. Par la suite, nous avons également identifié des problèmes avec certains composants, ce qui nous a obligés à remplacer le capteur ultrasonique et le décodeur 7 segments défectueux.
+Ces découvertes ont nécessité des ajustements supplémentaires dans notre conception. 
 
-En ce qui concerne le code micro-python, la gestion des thread et la communication inter-thread fût compliquée, c'est pourquoi nous avons temporairement abandonner l'idée de gérer les thread. Celle-ci serait une amélioration future pour que le projet soit parfaitement fonctionnel.
-Nous avons découvert un problème de conversion binaire qui a été réglée ensuite, ce qui a permis d'afficher les bonnes valeures en sortie.
+En ce qui concerne le code micro-python, nous avons rencontré des difficultés dans la gestion des threads et la communication entre eux, ce qui nous a poussés à temporairement abandonner cette approche. Cependant, nous considérons la gestion des threads comme une amélioration future pour rendre le projet parfaitement fonctionnel.
 
-Finalement ce projet nous a posé pas mal de problèmes alors qu'a première vue il nous parraissait assez simple. Au fur et mesure que l'on avancait dans celui-ci, nous nous sommes aperçus que les erreurs et les composants ne fonctionnant pas nous ont fais perdre pas mal de temps.
+Nous avons également identifié un problème de conversion binaire, mais nous avons pu le résoudre par la suite. Cette correction a permis d'afficher les bonnes valeurs en sortie.
+
+Finalement, ce projet s'est avéré plus complexe que prévu initialement. Au départ, il semblait simple, mais au fur et à mesure de notre avancement, nous avons réalisé que nous étions confrontés à plusieurs problèmes. Les erreurs de conception et les composants défectueux ont entraîné une perte de temps considérable.
 
 ### Améliorations possibles
 Nous avons pensé a plusieurs améliorations possibles pour ce projet. 
