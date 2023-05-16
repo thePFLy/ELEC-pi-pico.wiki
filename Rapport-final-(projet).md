@@ -6,7 +6,7 @@
 **Ressources**: 
 * matériel: notes et schémas
 * personnes: l'entièreté du groupe
-* temps: 2h
+* temps: 2h _13/02/2023_
 
 2. **Établir un plan de travail**
 Afin d'assurer que le projet soit fini à temps, il était important pour nous de définir les étapes ainsi que un planning pour tout le projet.
@@ -27,7 +27,7 @@ Lorsque le schéma logique a été "correctement" implémenté, nous avons dans 
 Cette étape a demandé beaucoup de changements notamment sur l'étape du schéma logique de Eagle qui n'était pas totalement optimal.
 **Ressources**: 
 * matériel: Eagle, impression
-* personnes: Julien
+* personnes: Julien, Simon
 * temps: 3 jours
 
 5. Connexion avec le Pico
@@ -71,11 +71,6 @@ Rendu du rapport mi-projet et fichier Eagle .brd
 * matériel: Github, Schémas, word
 * personnes: Simon et review des autres membres du groupe
 * temps: 1 jour
-
-décomposant le projet en étapes principales,
-et s'il y a lieu en sous-étapes, avec pour chacune d'elles une
-estimation des ressources nécessaires (matérielles et humaines),
-du temps de réalisation et de la date de réalisation
 
 ### Répartition des tâches
 Notre groupe s'est réparti les tâches de façon à ce que tout le monde travaille ou participe un minimum au projet. Nous avons d'abord réfléchi tous ensemble au fonctionnement de celui-ci et ensuite avons développé notre idée lors des cours pratique au laboratoire en comprenant dans un premier temps le fonctionnement du Raspberry pi PICO et de sa connexion avec un IDE. Les plans sur Eagle ont ensuite été implémenté en distanciel sur plusieurs semaines. Le code (main et interface graphique) quant à lui a été mis en place indépendamment par certains membre du groupe, en utilisant les autres membres du groupe comme peer review.
