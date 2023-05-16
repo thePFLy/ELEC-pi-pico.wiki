@@ -33,16 +33,31 @@ Cette étape a demandé beaucoup de changements notamment sur l'étape du schém
 5. Connexion avec le Pico
 * _Installation des requirements_: Lors d'un labo, nous avons eu la possibilité d'utiliser le Raspberry Pi pico et en avons donc profité pour installer les outils nécessaire au projet tel que micro-python, Thonny...
 * _Initialisation du code et réflexion_: Réflexion pour le code de plusieurs problématiques et début d'implémentation ce celui-ci
+**Ressources**: 
+* matériel: Eagle, impression
+* personnes: Achille et Maxime pour l'implémentation du code
+* temps: 3 jours
 
 6. mi-rpojet
 Rendu du rapport mi-projet et fichier Eagle .brd
+**Ressources**: 
+* matériel: Wiki, word
+* personnes: Simon et review des autres membres du groupe
+* temps: 1 jour
 
-7. Reçu du PCB ----> feuille de papier
-* soudures (jonas)
-* test connexion
-* test du code
+7. Reçu du PCB
+* _soudures _: Le reçu du PCB et le labo nous ont permis la soudure des différents composants avec le PCB.
+* _test de connexion_: connexion réussie
+* _test du code_: Code mis en place non-fonctionnel 
+**Ressources**: 
+* matériel: fer a souder, Thonny et Raspberry pi pico
+* personnes: Jonas pour toute la soudure et les tests par le groupe
+* temps: 2-3 jours
+
 8. Implémentation du fonctionnement correct de la connexion PCB-code ----> feuille de papier
+
 9. Connexion micro-python et interface graphique ----> feuille de papier
+
 10. rapport final
 
 décomposant le projet en étapes principales,
