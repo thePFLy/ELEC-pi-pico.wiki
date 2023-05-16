@@ -81,11 +81,9 @@ Le permier problème a été l'oubli du pont diviseur de tension pour la data ve
 Un certain nombre de soucis avec les composants ont été découvert par la suite, nous avons du changer le capteur ultra-son et le décodeur 7 segment car ceux-ci étaient déffectueux.
 
 En ce qui concerne le code micro-python, la gestion des thread et la communication inter-thread fût compliquée, c'est pourquoi nous avons temporairement abandonner l'idée de gérer les thread. Celle-ci serait une amélioration future pour que le projet soit parfaitement fonctionnel.
+Nous avons découvert un problème de conversion binaire qui a été réglée ensuite, ce qui a permis d'afficher les bonnes valeures en sortie 
 
-
-
-Finalement
-Ce projet nous a posé pas mal de problèmes alors qu'a première vue il nous parraissait assez simple. Au fur et mesure que l'on avancait dans celui-ci, nous nous sommes aperçus que les erreurs et les composants ne fonctionnant pas nous ont fais perdre pas mal de temps.
+Finalement ce projet nous a posé pas mal de problèmes alors qu'a première vue il nous parraissait assez simple. Au fur et mesure que l'on avancait dans celui-ci, nous nous sommes aperçus que les erreurs et les composants ne fonctionnant pas nous ont fais perdre pas mal de temps.
 
 ### Les limites du système, les améliorations à y apporter
 redesign du pcb, capteur bon sens etc
