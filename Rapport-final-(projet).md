@@ -54,11 +54,23 @@ Rendu du rapport mi-projet et fichier Eagle .brd
 * personnes: Jonas pour toute la soudure et les tests par le groupe
 * temps: 2-3 jours
 
-8. Implémentation du fonctionnement correct de la connexion PCB-code ----> feuille de papier
+8. Implémentation du fonctionnement correct de la connexion PCB-code
+**Ressources**: 
+* matériel: Thonny et Raspberry pi pico
+* personnes: Julien et Maxime
+* temps: 3 jours
 
-9. Connexion micro-python et interface graphique ----> feuille de papier
+9. Connexion micro-python et interface graphique
+**Ressources**: 
+* matériel: Thonny, IDE python
+* personnes: Maxime
+* temps: 4h
 
 10. rapport final
+**Ressources**: 
+* matériel: Github, Schémas, word
+* personnes: Simon et review des autres membres du groupe
+* temps: 1 jour
 
 décomposant le projet en étapes principales,
 et s'il y a lieu en sous-étapes, avec pour chacune d'elles une
