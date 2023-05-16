@@ -94,10 +94,11 @@ Nous avons également identifié un problème de conversion binaire, mais nous a
 Finalement, ce projet s'est avéré plus complexe que prévu initialement. Au départ, il semblait simple, mais au fur et à mesure de notre avancement, nous avons réalisé que nous étions confrontés à plusieurs problèmes. Les erreurs de conception et les composants défectueux ont entraîné une perte de temps considérable.
 
 ### Améliorations possibles
-Nous avons pensé a plusieurs améliorations possibles pour ce projet. 
-Avant tout, notre pcb n'est pas parfaitement conçu, il comporte quelques erreurs qui necessitent un changement tel que le placement du capteur ultra-son/afficheurs 7 segments qui sont confectionnés de façon à mesurer la distance derrière et non devant comme le voudrait le projet, il faudrait donc modifier le sens du capteur ultra-son.
-La prochaine étape serait la mise en place des thread pour l'élégance du programme. 
-Une application plus avancée de ce projet serait le calcul de la distance lors de l'interaction avec une gachette imprimée en 3D ou même l'utilisation d'un sensor mesurant les distances en diagonale.
+Nous avons identifié plusieurs améliorations potentielles pour ce projet. Tout d'abord, nous avons constaté que notre PCB n'était pas parfaitement conçu et comportait quelques erreurs. Par exemple, le placement du capteur ultrasonique et des afficheurs 7 segments est actuellement configuré pour mesurer la distance à l'arrière plutôt qu'à l'avant, ce qui nécessiterait une modification pour inverser le sens du capteur ultrasonique.
+
+La prochaine étape que nous envisageons serait d'implémenter la gestion des threads dans notre programme. Cela améliorerait l'élégance et l'efficacité de notre code en permettant une exécution simultanée de différentes tâches.
+
+Envisageant des perspectives plus avancées pour ce projet, nous pourrions envisager d'intégrer des fonctionnalités supplémentaires. Par exemple, une application plus avancée pourrait impliquer le calcul de la distance lors de l'interaction avec une gâchette imprimée en 3D. De plus, l'utilisation d'un capteur mesurant les distances en diagonale pourrait permettre une meilleure précision et une plus grande flexibilité dans les mesures.
 
 
 ### Conclusion
