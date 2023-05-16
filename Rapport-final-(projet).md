@@ -26,6 +26,7 @@ Notre groupe s'est réparti les tâches de façon à ce que tout le monde travai
 ## Bibliographie
 
 ## Groupe 7
+
 *MOERS Simon
 *DOUROV Maxime
 *HOORENS Julien
