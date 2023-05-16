@@ -4,7 +4,7 @@
 **Schéma éléctronique logique**  
 ![image](https://github.com/thePFLy/ELEC-pi-pico/assets/92318644/ecefe8e4-9664-4519-995a-a88c191feec2)
 
-** Schéma du PCB**  
+**Schéma du PCB**  
 ![image](https://github.com/thePFLy/ELEC-pi-pico/assets/92318644/f43c92ba-780f-42d6-928e-767eb3e331c4)
 
 
