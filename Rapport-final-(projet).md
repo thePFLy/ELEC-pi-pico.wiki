@@ -5,12 +5,18 @@
 * fonctionnement
 * idées
 2. Établir un plan de travail
-3. Mise en place du schéma logique
-4. Connexion avec le Pico 
+3. Mise en place du schéma logique (Eagle)
+4. Création du PCB
+5. Connexion avec le Pico 
 * Installation de micropython et outils (thonny)
-* Début du code + réflexion
-5.
-6.
+* Début du code + réflexion 
+* code non testé
+6. Reçu du PCB
+* soudures
+* test connexion
+* test du code
+7. Implémentation du fonctionnement correct de la connexion PCB-code
+8. Connexion micro-python et interface graphique
 
 décomposant le projet en étapes principales,
 et s'il y a lieu en sous-étapes, avec pour chacune d'elles une
