@@ -107,7 +107,7 @@ Nous sommes conscients des améliorations possibles mais n'avons pas eu l'occasi
 
 ## Conclusions personnelles
 * MOERS Simon: Malgré les difficultées rencontrées, le projet m'a permis d'en apprendre sur les micro-controlleurs et la manière de les connecter avec différents composants. 
-* DOUROV Maxime:
+* DOUROV Maxime: Le projet était amusant et une expérience rafraîchissante dans l'océan infini des projets de programmation pure. Le fait de devoir tester et concevoir notre propre PCB a été enrichissant, dans le sens où, contrairement aux breadboards, il n'est pas possible de changer facilement la disposition des connexions. Cela s'est révélé être un problème dans notre cas.
 * HOORENS Julien: J'aurais préféré utiliser autre chose que du micropython comme par ex de l'arduino mais le projet reste intéréssant dans son ensemble.
 * CRUQUENAIRE Achille:
 * GENDEBIEN Jonas:
