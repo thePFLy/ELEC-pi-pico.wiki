@@ -81,19 +81,22 @@ Le permier problème a été l'oubli du pont diviseur de tension pour la data ve
 Un certain nombre de soucis avec les composants ont été découvert par la suite, nous avons du changer le capteur ultra-son et le décodeur 7 segment car ceux-ci étaient déffectueux.
 
 En ce qui concerne le code micro-python, la gestion des thread et la communication inter-thread fût compliquée, c'est pourquoi nous avons temporairement abandonner l'idée de gérer les thread. Celle-ci serait une amélioration future pour que le projet soit parfaitement fonctionnel.
-Nous avons découvert un problème de conversion binaire qui a été réglée ensuite, ce qui a permis d'afficher les bonnes valeures en sortie 
+Nous avons découvert un problème de conversion binaire qui a été réglée ensuite, ce qui a permis d'afficher les bonnes valeures en sortie.
 
 Finalement ce projet nous a posé pas mal de problèmes alors qu'a première vue il nous parraissait assez simple. Au fur et mesure que l'on avancait dans celui-ci, nous nous sommes aperçus que les erreurs et les composants ne fonctionnant pas nous ont fais perdre pas mal de temps.
 
-### Les limites du système, les améliorations à y apporter
-redesign du pcb, capteur bon sens etc
-thread pour élégance
-calculer la distance lors d'un tir avec une gachette
+### Améliorations possibles
+Nous avons pensé a plusieurs améliorations possibles pour ce projet. 
+Avant tout, notre pcb n'est pas parfaitement conçu, il comporte quelques erreurs qui necessitent un changement tel que le placement du capteur ultra-son/afficheurs 7 segments qui sont confectionnés de façon à mesurer la distance derrière et non devant comme le voudrait le projet, il faudrait donc modifier le sens du capteur ultra-son.
+La prochaine étape serait la mise en place des thread pour l'élégance du programme. 
+Une application plus avancée de ce projet serait le calcul de la distance lors de l'interaction avec une gachette imprimée en 3D ou même l'utilisation d'un sensor mesurant les distances en diagonale.
+
 
 ### Conclusion
 fun elec
 comm seriale > en artduino
 temps mal gerer par rapport aux autres projets
+
 
 ### Conclusions personnelles
 * MOERS Simon: 
