@@ -288,10 +288,13 @@ if __name__ == "__main__":
 ```
 
 ## Tests
-* Communication serial
-* Affichage 7 segments
-* Conversion binaire
-* Communication avec le capteur ultra-son
+* Communication serial : Nous avons vérifié la communication serial entre le Raspberry Pi Pico et l'ordinateur. Nous avons transmis des données entre les deux dispositifs pour nous assurer que la communication se déroule correctement.
+
+* Affichage sur les 7 segments : Nous avons testé l'affichage des valeurs mesurées sur les afficheurs 7 segments. Nous avons vérifié que les chiffres étaient correctement affichés et que les transitions entre les différentes valeurs étaient fluides.
+
+* Conversion binaire : Nous avons effectué des tests pour vérifier la précision de la conversion binaire des données mesurées. Nous avons comparé les valeurs affichées sur les 7 segments avec les valeurs attendues, en nous assurant que la conversion binaire était correcte.
+
+* Communication avec le capteur ultrason : Nous avons testé la communication entre le Raspberry Pi Pico et le capteur ultrason. Nous avons mesuré différentes distances et nous sommes assurés que les valeurs mesurées correspondaient aux distances réelles. Nous avons également vérifié que le capteur ultrason était correctement configuré et fonctionnait de manière fiable.
 
 ## Conformité par rapport au cahier des charges
 
