@@ -1,42 +1,44 @@
 ## Planning du projet
 ### Étapes principales et sous-étapes
-1. Comprendre la problématique ----> feuille de papier
-* raisonnement
-* fonctionnement
+1. Comprendre la problématique
+* Raisonnement: Après avoir déterminé le but de ce projet, la première étape a été de penser à la façon d'atteindre la travail demandé et la logique à mettre en place pour l'atteindre
+* fonctionnement: 
 * idées
-2. Établir un plan de travail ----> feuille de papier
-3. Mise en place du schéma logique (Eagle) ----> feuille de papier
-4. Création du PCB ----> feuille de papier
-5. Connexion avec le Pico  ----> feuille de papier
+2. Établir un plan de travail ----> Agenda
+3. Mise en place du schéma logique (Eagle) ----> Logiciel Eagle 
+4. Création du PCB ----> Eagle + entreprise
+5. Connexion avec le Pico
 * Installation de micropython et outils (thonny) ----> feuille de papier
 * Début du code + réflexion 
 * code non testé
-6. Reçu du PCB ----> feuille de papier
-* soudures
+6. mi-rpojet
+7. Reçu du PCB ----> feuille de papier
+* soudures (jonas)
 * test connexion
 * test du code
-7. Implémentation du fonctionnement correct de la connexion PCB-code ----> feuille de papier
-8. Connexion micro-python et interface graphique ----> feuille de papier
+8. Implémentation du fonctionnement correct de la connexion PCB-code ----> feuille de papier
+9. Connexion micro-python et interface graphique ----> feuille de papier
+10. rapport final
 
 décomposant le projet en étapes principales,
 et s'il y a lieu en sous-étapes, avec pour chacune d'elles une
 estimation des ressources nécessaires (matérielles et humaines),
-du temps de réalisation et de la date de réalisation rawéééééééééééééééé
+du temps de réalisation et de la date de réalisation
 
-## Répartition des tâches
+### Répartition des tâches
 Notre groupe s'est réparti les tâches de façon à ce que tout le monde travaille ou participe un minimum au projet. Nous avons d'abord réfléchi tous ensemble au fonctionnement de celui-ci et ensuite avons développé notre idée lors des cours pratique au laboratoire en comprenant dans un premier temps le fonctionnement du Raspberry pi PICO et de sa connexion avec un IDE. Les plans sur Eagle ont ensuite été implémenté en distanciel sur plusieurs semaines. Le code (main et interface graphique) quant à lui a été mis en place indépendamment par certains membre du groupe, en utilisant les autres membres du groupe comme peer review.
 
-## Problèmes rencontrés, solutions apportées
+### Problèmes rencontrés, solutions apportées
 
-## Les limites du système, les améliorations à y apporter
+### Les limites du système, les améliorations à y apporter
 
-## Conclusion
+### Conclusion
 
-## Conclusions personnelles
+### Conclusions personnelles
 
-## Bibliographie
+### Bibliographie
 
-## Groupe 7
+### Groupe 7
 
 * MOERS Simon
 * DOUROV Maxime
