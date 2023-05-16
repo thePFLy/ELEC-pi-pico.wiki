@@ -22,14 +22,21 @@ Cette étapes consiste à mettre en place le schéma logique correctement pensé
 * personnes: Julien, Maxime, Simon
 * temps: 2 jours
 
-4. Création du PCB ----> Eagle + entreprise
+4. Création du PCB
+Lorsque le schéma logique a été "correctement" implémenté, nous avons dans Eagle implémenté le PCB qui sera ensuite imprimé.
+Cette étape a demandé beaucoup de changements notamment sur l'étape du schéma logique de Eagle qui n'était pas totalement optimal.
+**Ressources**: 
+* matériel: Eagle, impression
+* personnes: Julien
+* temps: 3 jours
 
 5. Connexion avec le Pico
-* Installation de micropython et outils (thonny) ----> feuille de papier
-* Début du code + réflexion 
-* code non testé
+* _Installation des requirements_: Lors d'un labo, nous avons eu la possibilité d'utiliser le Raspberry Pi pico et en avons donc profité pour installer les outils nécessaire au projet tel que micro-python, Thonny...
+* _Initialisation du code et réflexion_: Réflexion pour le code de plusieurs problématiques et début d'implémentation ce celui-ci
 
 6. mi-rpojet
+Rendu du rapport mi-projet et fichier Eagle .brd
+
 7. Reçu du PCB ----> feuille de papier
 * soudures (jonas)
 * test connexion
