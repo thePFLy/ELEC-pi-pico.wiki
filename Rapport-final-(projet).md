@@ -110,7 +110,8 @@ Nous sommes conscients des améliorations possibles mais n'avons pas eu l'occasi
 * DOUROV Maxime: Le projet était amusant et une expérience rafraîchissante dans l'océan infini des projets de programmation pure. Le fait de devoir tester et concevoir notre propre PCB a été enrichissant, dans le sens où, contrairement aux breadboards, il n'est pas possible de changer facilement la disposition des connexions. Cela s'est révélé être un problème dans notre cas.
 * HOORENS Julien: J'aurais préféré utiliser autre chose que du micropython comme par ex de l'arduino mais le projet reste intéréssant dans son ensemble.
 * CRUQUENAIRE Achille: J'avais pas mal d'attente pour ce projet car je n'ai pas d'expérience avec la programmation de micro-contrôleurs et la conception de PCB. Et ce fut une expérience plutôt enrichissante car micro-python demande une réflexion très différente comparé à la programmation en python "classique" vu que c'est plus bas niveau. De même la conception de PCB est très différents de la confection de circuits sur des breadboards étant donné qu'une fois que le PCB est imprimé, il n'est plus possible de faire de modifications du circuit. Au final ce fut un projet intéressant et original par rapport aux projets d'autres cours de programmation.
-* GENDEBIEN Jonas:
+* GENDEBIEN Jonas: ce projet d'électronique digitale était quelque chose que j'anticipais beaucoup car cette matière est selon moi une des plus intéressantes. Souder et designer des PCB sont des compétences qui étaient complètement nouvelles pour moi. Pouvoir mettre en pratique ce que nous avons vu de manière plus théorique dans les autres cours d'électronique était très satisfaisant à mettre en place. Le fait de devoir aussi écrire du code avec la configuration physique en tête était intéressant et assez rafraîchissant dans une formation fort axé sur la programmation pure.
+
 
 ### Groupe 7
 
