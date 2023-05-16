@@ -4,10 +4,6 @@
 * _Raisonnement_: Après avoir déterminé le but de ce projet, la première étape a été de penser à la façon d'atteindre la travail demandé et la logique à mettre en place pour l'atteindre
 * _fonctionnement_: Comment les connexions entre les différents appareil (pico, pcb, ...) vont être mis en place.
 > Ressources: 
-
-***
-
-***
 * matériel: notes et schémas
 * personnes: l'entièreté du groupe
 * temps: 2h
