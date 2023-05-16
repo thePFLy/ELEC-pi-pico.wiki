@@ -71,7 +71,7 @@ Rendu du rapport mi-projet et fichier Eagle .brd
 * personnes: Simon et review des autres membres du groupe
 * temps: 1 jour `16/05/2023`
 
-### Répartition des tâches
+## Répartition des tâches
 Notre groupe s'est organisé de manière à ce que tous les membres participent au projet, bien que certains aient contribué plus activement que d'autres. Nous avons réparti les tâches de manière équilibrée, en tenant compte des compétences et des disponibilités de chacun.
 
 Nous avons entamé une réflexion collective sur le fonctionnement du projet, puis nous avons développé nos idées lors des séances pratiques en laboratoire, en nous familiarisant avec le Raspberry Pi Pico et son intégration avec un IDE.
@@ -82,7 +82,7 @@ En ce qui concerne le code, certains membres du groupe ont pris en charge le dé
 
 Bien que la participation ait pu varier entre les membres, nous avons valorisé les contributions de chacun et tiré parti de leurs compétences individuelles dans la mesure du possible. Notre collaboration active et notre organisation efficace nous ont permis de progresser dans le projet et de réaliser des avancées significatives.
 
-### Problèmes rencontrés, solutions apportées
+## Problèmes rencontrés, solutions apportées
 
 Le premier problème rencontré a été l'oubli du pont diviseur de tension pour la data provenant du capteur ultrasonique. Nous avons dû revoir le schéma sur Eagle afin de corriger cette omission avant de renvoyer le PCB pour l'impression. Par la suite, nous avons également identifié des problèmes avec certains composants, ce qui nous a obligés à remplacer le capteur ultrasonique et le décodeur 7 segments défectueux.
 Ces découvertes ont nécessité des ajustements supplémentaires dans notre conception. 
@@ -101,11 +101,11 @@ La prochaine étape que nous envisageons serait d'implémenter la gestion des th
 Envisageant des perspectives plus avancées pour ce projet, nous pourrions envisager d'intégrer des fonctionnalités supplémentaires. Par exemple, une application plus avancée pourrait impliquer le calcul de la distance lors de l'interaction avec une gâchette imprimée en 3D. De plus, l'utilisation d'un capteur mesurant les distances en diagonale pourrait permettre une meilleure précision et une plus grande flexibilité dans les mesures.
 
 
-### Conclusion
+## Conclusion
 En conclusion, nous avons trouvé l'ensemble de ce projet très amusant. Cependant, nous reconnaissons que notre gestion du temps n'a pas été optimale par rapport à d'autres projets auxquels nous avons dû avancer simultanément. Nous avons également rencontré des difficultés avec MicroPython et estimons que la communication série serait plus efficace avec Arduino.
 Nous sommes conscients des améliorations possibles mais n'avons pas eu l'occasion de le mettre en place du à notre gestion de temps.
 
-### Conclusions personnelles
+## Conclusions personnelles
 * MOERS Simon: Malgré les difficultées rencontrées, le projet m'a permis d'en apprendre sur les micro-controlleurs et la manière de les connecter avec différents composants. 
 * DOUROV Maxime:
 * HOORENS Julien: J'aurais préféré utiliser autre chose que du micropython comme par ex de l'arduino mais le projet reste intéréssant dans son ensemble.
