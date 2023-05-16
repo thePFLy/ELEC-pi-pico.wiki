@@ -76,11 +76,15 @@ Rendu du rapport mi-projet et fichier Eagle .brd
 Notre groupe s'est réparti les tâches de façon à ce que tout le monde travaille ou participe un minimum au projet. Nous avons d'abord réfléchi tous ensemble au fonctionnement de celui-ci et ensuite avons développé notre idée lors des cours pratique au laboratoire en comprenant dans un premier temps le fonctionnement du Raspberry pi PICO et de sa connexion avec un IDE. Les plans sur Eagle ont ensuite été implémenté en distanciel sur plusieurs semaines. Le code (main et interface graphique) quant à lui a été mis en place indépendamment par certains membre du groupe, en utilisant les autres membres du groupe comme peer review.
 
 ### Problèmes rencontrés, solutions apportées
-pont diviseur de tension oublié pcb mais finalement mis avant l'imrpession -> ok
-le sonometre marche pas, remplacer . prob port du raspberry ? finalemetn sonometre capteur ultrason
-decodeur 7seg mort ou endommagé à remplacer 
-difficulté avec la com entre thread qui ne marche pas
 
+Le permier problème a été l'oubli du pont diviseur de tension pour la data venant du capteur ultra-son. Nous avions du donc retravailler le pcb sur Eagle afin de le renvoyer pour l'impression du pcb.
+Un certain nombre de soucis avec les composants ont été découvert par la suite, nous avons du changer le capteur ultra-son et le décodeur 7 segment car ceux-ci étaient déffectueux.
+
+En ce qui concerne le code micro-python, la gestion des thread fût compliquée, c'est pourquoi nous avons temporairement abandonner l'idée de gérer les thread. Celle-ci serait une amélioration future pour que le projet soit parfaitement fonctionnel.
+
+
+Finalement
+Ce projet nous a semblé assez simple a première vue mais au fur et mesure que l'on avancait dans celui-ci, nous nous sommes aperçus que les erreurs et les composants ne fonctionnant pas nous ont fais perdre pas mal de temps.
 
 ### Les limites du système, les améliorations à y apporter
 redesign du pcb, capteur bon sens etc
