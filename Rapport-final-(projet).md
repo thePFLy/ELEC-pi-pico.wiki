@@ -15,7 +15,9 @@ Afin d'assurer que le projet soit fini à temps, il était important pour nous d
 * personnes: l'entièreté du groupe
 * temps: 1h
 
-3. Mise en place du schéma logique (Eagle) ----> Logiciel Eagle 
+3. Mise en place du schéma logique ----> Logiciel Eagle 
+Cette étapes consiste à mettre en place le schéma logique correctement pensé du projet. Nous avons utilisé Eagle pour cette étape, ce qui nous permettra d'ensuite créer le PCB à partir de ce schéma.
+
 4. Création du PCB ----> Eagle + entreprise
 5. Connexion avec le Pico
 * Installation de micropython et outils (thonny) ----> feuille de papier
