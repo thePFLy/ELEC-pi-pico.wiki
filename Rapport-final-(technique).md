@@ -302,4 +302,7 @@ if __name__ == "__main__":
 ## Caractéristiques techniques
 * Raspberry Pi PICO
 * Sonde à ultrasons HC-SR04.
-* 7 segments à cathode communes
+* Décodeur 7 segments à cathode communes 4511
+* Résistances
+* Transistors 2N2222
+* Afficheur 7 segment à cathode commune
