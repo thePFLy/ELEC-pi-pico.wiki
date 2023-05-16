@@ -112,8 +112,6 @@ Nous sommes conscients des améliorations possibles mais n'avons pas eu l'occasi
 * CRUQUENAIRE Achille:
 * GENDEBIEN Jonas:
 
-### Bibliographie
-
 ### Groupe 7
 
 * MOERS Simon
