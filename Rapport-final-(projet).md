@@ -1,9 +1,14 @@
 ## Planning du projet
 ### Étapes principales et sous-étapes
-1.
-2.
-3.
-4.
+1. Comprendre la problématique
+* raisonnement
+* fonctionnement
+* idées
+2. Établir un plan de travail
+3. Mise en place du schéma logique
+4. Connexion avec le Pico 
+* Installation de micropython et outils (thonny)
+* Début du code + réflexion
 5.
 6.
 
