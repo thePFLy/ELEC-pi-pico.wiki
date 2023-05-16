@@ -1,7 +1,7 @@
 ## Planning du projet
 ### Étapes principales et sous-étapes
 1. Comprendre la problématique
-* **Raisonnement**: Après avoir déterminé le but de ce projet, la première étape a été de penser à la façon d'atteindre la travail demandé et la logique à mettre en place pour l'atteindre
+* **Raisonnement**: _Après avoir déterminé le but de ce projet, la première étape a été de penser à la façon d'atteindre la travail demandé et la logique à mettre en place pour l'atteindre_
 * **fonctionnement**: 
 * **idées**
 2. Établir un plan de travail ----> Agenda
