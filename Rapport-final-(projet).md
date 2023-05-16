@@ -9,14 +9,14 @@
 * temps: 2h `13/02/2023`
 
 2. **Établir un plan de travail**
-Afin d'assurer que le projet soit fini à temps, il était important pour nous de définir les étapes ainsi que un planning pour tout le projet.
+Afin d'assurer que le projet soit fini à temps, il était important pour nous de définir les étapes ainsi que un planning pour tout le projet.  
 **Ressources**: 
 * matériel: Agenda
 * personnes: l'entièreté du groupe
 * temps: 1h `15/02/2023`
 
 3. Mise en place du schéma logique
-Cette étapes consiste à mettre en place le schéma logique correctement pensé du projet. Nous avons utilisé Eagle pour cette étape, ce qui nous permettra d'ensuite créer le PCB à partir de ce schéma.
+Cette étapes consiste à mettre en place le schéma logique correctement pensé du projet. Nous avons utilisé Eagle pour cette étape, ce qui nous permettra d'ensuite créer le PCB à partir de ce schéma.  
 **Ressources**: 
 * matériel: Eagle
 * personnes: Julien, Maxime, Simon
@@ -24,7 +24,7 @@ Cette étapes consiste à mettre en place le schéma logique correctement pensé
 
 4. Création du PCB
 Lorsque le schéma logique a été "correctement" implémenté, nous avons dans Eagle implémenté le PCB qui sera ensuite imprimé.
-Cette étape a demandé beaucoup de changements notamment sur l'étape du schéma logique de Eagle qui n'était pas totalement optimal.
+Cette étape a demandé beaucoup de changements notamment sur l'étape du schéma logique de Eagle qui n'était pas totalement optimal.  
 **Ressources**: 
 * matériel: Eagle, impression
 * personnes: Julien, Simon
@@ -32,14 +32,14 @@ Cette étape a demandé beaucoup de changements notamment sur l'étape du schém
 
 5. Connexion avec le Pico
 * _Installation des requirements_: Lors d'un labo, nous avons eu la possibilité d'utiliser le Raspberry Pi pico et en avons donc profité pour installer les outils nécessaire au projet tel que micro-python, Thonny...
-* _Initialisation du code et réflexion_: Réflexion pour le code de plusieurs problématiques et début d'implémentation ce celui-ci
+* _Initialisation du code et réflexion_: Réflexion pour le code de plusieurs problématiques et début d'implémentation ce celui-ci  
 **Ressources**: 
 * matériel: Eagle, impression
 * personnes: Achille et Maxime pour l'implémentation du code
 * temps: 3 jours `Semaine du 02/03/2023 au 12/03/2023`
 
 6. mi-rpojet
-Rendu du rapport mi-projet et fichier Eagle .brd
+Rendu du rapport mi-projet et fichier Eagle .brd  
 **Ressources**: 
 * matériel: Wiki, word
 * personnes: Simon et review des autres membres du groupe
@@ -48,25 +48,25 @@ Rendu du rapport mi-projet et fichier Eagle .brd
 7. Reçu du PCB
 * _soudures _: Le reçu du PCB et le labo nous ont permis la soudure des différents composants avec le PCB.
 * _test de connexion_: connexion réussie
-* _test du code_: Code mis en place non-fonctionnel 
+* _test du code_: Code mis en place non-fonctionnel   
 **Ressources**: 
 * matériel: fer a souder, Thonny et Raspberry pi pico
 * personnes: Jonas pour toute la soudure et les tests par le groupe
 * temps: 2-3 jours `03/05/2023`
 
-8. Implémentation du fonctionnement correct de la connexion PCB-code
+8. Implémentation du fonctionnement correct de la connexion PCB-code  
 **Ressources**: 
 * matériel: Thonny et Raspberry pi pico
 * personnes: Julien et Maxime
 * temps: 3 jours `16/05/2023`
 
-9. Connexion micro-python et interface graphique
+9. Connexion micro-python et interface graphique  
 **Ressources**: 
 * matériel: Thonny, IDE python
 * personnes: Maxime
 * temps: 4h `16/05/2023`
 
-10. rapport final
+10. rapport final  
 **Ressources**: 
 * matériel: Github, Schémas, word
 * personnes: Simon et review des autres membres du groupe
