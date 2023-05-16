@@ -1,4 +1,21 @@
 ## Déscriptif de la carte
+La carte comporte tout d'abord un micro-contolleur Raspberry Pi Pico qui gère l'ensemble des composants présents sur le PCB. Un capteur ultrason qui nous permet de mesurer la distance entre lui et un objet. 
+Deux afficheurs 7 segments sont aussi présents afin d'afficher la valeur mesurée par le capteur. Ceux-ci sont protégé par des résistances et leur affichage est géré par le décodeur 7 segments.
+Nous avons implémenté des transistors qui permet de switcher de afficheur 7 segments   
+
+Un micro controlleur pi pico qui gère le tt
+Capteur ultra-son mesurer distance
+deux afficheurs 7 segments
+decodeur cathode commune
+deux tansistors 
+deux leds
+des resistances pour protéger les diff composants
+
+Brancher le pico sur un ordinateur
+et demarrer l'application avec la gui
+définir la distance limite
+la distance se mesure en face du capteur 
+
 
 ## Schémas
 **Schéma éléctronique logique**  
