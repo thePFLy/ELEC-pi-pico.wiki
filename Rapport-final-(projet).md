@@ -1,9 +1,9 @@
 ## Planning du projet
 ### Étapes principales et sous-étapes
 1. Comprendre la problématique
-* Raisonnement: Après avoir déterminé le but de ce projet, la première étape a été de penser à la façon d'atteindre la travail demandé et la logique à mettre en place pour l'atteindre
-* fonctionnement: 
-* idées
+* **Raisonnement**: Après avoir déterminé le but de ce projet, la première étape a été de penser à la façon d'atteindre la travail demandé et la logique à mettre en place pour l'atteindre
+* **fonctionnement**: 
+* **idées**
 2. Établir un plan de travail ----> Agenda
 3. Mise en place du schéma logique (Eagle) ----> Logiciel Eagle 
 4. Création du PCB ----> Eagle + entreprise
