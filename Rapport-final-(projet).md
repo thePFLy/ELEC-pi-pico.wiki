@@ -80,7 +80,10 @@ Notre groupe s'est réparti les tâches de façon à ce que tout le monde travai
 Le permier problème a été l'oubli du pont diviseur de tension pour la data venant du capteur ultra-son. Nous avions du donc retravailler le pcb sur Eagle afin de le renvoyer pour l'impression du pcb.
 Un certain nombre de soucis avec les composants ont été découvert par la suite, nous avons du changer le capteur ultra-son et le décodeur 7 segment car ceux-ci étaient déffectueux.
 
-En ce qui concerne le code micro-python, la gestion des thread fût compliquée, c'est pourquoi nous avons temporairement abandonner l'idée de gérer les thread. Celle-ci serait une amélioration future pour que le projet soit parfaitement fonctionnel.
+En ce qui concerne le code micro-python, la gestion des thread et la communication inter-thread fût compliquée, c'est pourquoi nous avons temporairement abandonner l'idée de gérer les thread. Celle-ci serait une amélioration future pour que le projet soit parfaitement fonctionnel.
+Des problèmes pour l'affichage des 7 segments
+comm inter-thread satisfaisante
+
 
 
 Finalement
